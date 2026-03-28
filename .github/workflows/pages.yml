@@ -19,11 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Build
-        run: {build_command}
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: {build_output_directory}
+          path: .
 
   deploy:
     needs: build
